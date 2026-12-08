@@ -1,0 +1,12 @@
+# R session & generated outputs
+.Rhistory
+.RData
+.Rproj.user/
+*.rds
+*.docx
+*.pdf
+*.tif
+*.tiff
+*.png
+.DS_Store
+Thumbs.db
